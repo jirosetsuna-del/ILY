@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eternal Love Message</title>
+  <style>
+    body {
+      background: linear-gradient(120deg,#fceabb,#f8b500 70%);
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #444;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 500px;
+      margin: 60px auto;
+      background: rgba(255,255,255,0.93);
+      box-shadow: 0 5px 35px rgba(64,40,0,0.18);
+      padding: 40px 30px 30px 30px;
+      border-radius: 19px;
+      text-align: center;
+    }
+    .heart {
+      font-size: 46px;
+      color: #d74d6e;
+      margin-bottom: 18px;
+      animation: beat 1.6s infinite;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      10% { transform: scale(1.11); }
+      20% { transform: scale(1); }
+    }
+    input[type="text"] {
+      width: 70%;
+      padding: 9px;
+      border-radius: 7px;
+      border: 1px solid #f8b500;
+      font-size: 1.1em;
+      margin-bottom: 16px;
+    }
+    button {
+      padding: 8px 24px;
+      font-size: 1.1em;
+      background: #f8b500;
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      cursor: pointer;
+      margin-bottom: 10px;
+      margin-top: 3px;
+    }
+    button:hover {
+      background: #d74d6e;
+    }
+    .message {
+      margin-top: 26px;
+      color: #6e2418;
+      font-size: 1.12em;
+      line-height: 1.41;
+      background: #fae6ed;
+      padding: 20px;
+      border-radius: 13px;
+      box-shadow: 0 2px 18px rgba(215,77,110,0.11);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="heart">♥</div>
+    <h2>Enter Your Name</h2>
+    <input type="text" id="userName" placeholder="Your Name Here">
+    <br>
+    <button onclick="showMessage()">Submit</button>
+    <div id="output"></div>
+  </div>
+  <script>
+    function showMessage() {
+      var name = document.getElementById('userName').value.trim();
+      var message = "<div class='message'>";
+      if (name) {
+        message += "<strong>" + name + ",</strong><br><br>";
+      }
+      message += "From the moment I met you, something within me knew that my life had found its missing piece. Loving you is not bound by the clock or calendar; it expands beyond days, months, and years. Time, to me, is only a witness to the depth of my devotion. Even if a thousand years passed, my love would remain unshaken, like a steady flame burning against the winds of change. You are the reason I wake each morning with hope, the comfort I seek in difficult moments, and the dream I hold close every night.<br><br>I imagine us walking through endless seasons together—spring blossoms, summer sunsets, autumn leaves, and winter snow—yet even those cycles cannot measure the permanence of my feelings. A thousand years may sound vast, but to me, it still feels too small to contain all that I feel for you. If eternity would allow, I would choose you again and again, in every life, across every universe. My soul recognizes yours as home, and in that truth, I find peace. Whether in silence or laughter, near or far, my heart will whisper the same vow: my love for you is endless.";
+      message += "</div>";
+      document.getElementById('output').innerHTML = message;
+    }
+  </script>
+</body>
+</html>
